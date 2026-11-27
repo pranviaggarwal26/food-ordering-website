@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">Foodie<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Explore Menu</a>
+            <a href="#cart">My Cart (<span id="navCartCount">0</span>)</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">DELICIOUS FOOD, DELIVERED</span>
+            <h1>Your favourite food,<br>delivered to your door.</h1>
+            <p>Discover delicious meals from our menu and order your favourites in just a few clicks.</p>
+            <a href="#menu" class="hero-btn">Explore Food</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=700"
+                alt="Delicious burger and fries"
+            >
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-container" id="menu">
+
+        <section class="menu-section">
+            <div class="section-heading">
+                <div>
+                    <span class="tagline">OUR MENU</span>
+                    <h2>Explore Our Food</h2>
+                </div>
+                <p>Fresh, tasty and made with love.</p>
+            </div>
+
+            <!-- Categories -->
+            <div class="categories" id="categories">
+                <button class="category-btn active" data-category="All">All</button>
+                <button class="category-btn" data-category="Pizza">Pizza</button>
+                <button class="category-btn" data-category="Burgers">Burgers</button>
+                <button class="category-btn" data-category="Indian">Indian</button>
+                <button class="category-btn" data-category="Desserts">Desserts</button>
+                <button class="category-btn" data-category="Drinks">Drinks</button>
+            </div>
+
+            <!-- Food Cards -->
+            <div class="food-grid" id="foodGrid"></div>
+        </section>
+
+        <!-- Shopping Cart -->
+        <aside class="cart-section" id="cart">
+            <div class="cart-heading">
+                <h2>Your Cart</h2>
+                <span class="cart-count" id="cartCount">0 items</span>
+            </div>
+
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+                    <span>🛒</span>
+                    <h3>Your cart is empty</h3>
+                    <p>Add some delicious food to get started!</p>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery Fee</span>
+                    <span id="deliveryFee">₹0</span>
+                </div>
+
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="total">₹0</span>
+                </div>
+
+                <button class="checkout-btn" id="checkoutBtn" disabled>
+                    Place Order
+                </button>
+
+                <p class="cart-note">Delivery fee is ₹40 on orders above ₹0.</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Foodie<span>.</span></h2>
+        <p>Good food. Good mood. Delivered to you.</p>
+        <p class="copyright">© 2026 Foodie. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
